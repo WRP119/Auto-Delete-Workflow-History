@@ -11,12 +11,12 @@ jobs:
 
     steps:
     - name: Checkout repository
-      uses: actions/checkout@v3  # 检出代码仓库
+      uses: actions/checkout@v4  # 检出代码仓库
 
     - name: Set up Python
-      uses: actions/setup-python@v4  # 设置 Python 环境
+      uses: actions/setup-python@v5  # 设置 Python 环境
       with:
-        python-version: '3.15'  # 使用 Python 3.15
+        python-version: '3.12'  # 使用稳定且受支持的 Python 版本
 
     - name: Install dependencies
       run: |
