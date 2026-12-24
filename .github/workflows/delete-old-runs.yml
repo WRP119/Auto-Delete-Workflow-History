@@ -25,5 +25,4 @@ jobs:
     - name: Run cleanup script
       env:
         MY_ACCESS_TOKEN: ${{ secrets.MY_ACCESS_TOKEN }}  # 从 GitHub secrets 获取 GitHub Token
-        MY_GITHUB_USER: ${{ secrets.MY_GITHUB_USER }}  # 从 GitHub secrets 获取 GitHub 用户名
       run: python main.py  # 运行 Python 脚本
